@@ -1,4 +1,4 @@
-# Welcome to the RoboCUP2015 wiki!
+# Welcome to BIU-RoboCup 2015 main website
 
 ## Pictures:
 
